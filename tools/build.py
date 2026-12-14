@@ -1,7 +1,7 @@
 """Generates the static pages. Run: python3 tools/build.py  (set SITE_URL first for correct SEO links)"""
 import os, json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = os.environ.get("SITE_URL", "https://ufinn-salon.vercel.app").rstrip("/")
+SITE = os.environ.get("SITE_URL", "https://ufinn-salon-website-chatbot.vercel.app").rstrip("/")
 PHONE_TEL, WA = "+919972313816", "https://wa.me/919972313816?text=Hi%20U%20Finn%2C%20I%27d%20like%20to%20book%20an%20appointment"
 ADDR = "Abhishek Circle, Main Road, Lokanayaka Nagar, Vijay Nagar 2nd Stage, Mahadeshwara Badavane Layout, Mysuru, Karnataka 570017"
 IG1, IG2 = "https://www.instagram.com/ufinn.unisexsalon/", "https://www.instagram.com/ufinn_salon/"
