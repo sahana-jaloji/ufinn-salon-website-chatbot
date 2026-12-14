@@ -1,0 +1,13 @@
+pypdf
+chromadb
+groq
+python-dotenv
+fastapi
+uvicorn
+langchain
+langchain-core
+langchain-community
+pymupdf
+langchain-text-splitters
+langchain-groq
+google-genai
